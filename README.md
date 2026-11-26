@@ -58,3 +58,18 @@ This is a simulated learning exercise, not a live security incident or a product
 - Basic security-event triage
 - Evidence-based reporting
 
+## Screenshots
+
+### Authentication Log Sample
+
+This screenshot shows the sample SSH authentication logs used in the investigation.
+
+![Authentication Log Sample](screenshots/authentication-log-sample.png)
+
+### Failed Login IP Analysis
+
+This screenshot shows the count of failed login attempts grouped by source IP address.
+
+![Failed Login IP Count](screenshots/failed-login-ip-count.png)
+
+
